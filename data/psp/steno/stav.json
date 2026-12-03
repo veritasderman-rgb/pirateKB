@@ -1,5 +1,5 @@
 {
- "aktualizovano": "2026-12-01",
+ "aktualizovano": "2026-12-03",
  "obdobi": {
   "2017": {
    "1": {
@@ -3662,13 +3662,13 @@
     "nesoulad_rec": 0,
     "podle_jmena": 0,
     "poslancu": 4,
-    "stranek_bez_rec": 26,
-    "stranek_stazeno": 26,
+    "stranek_bez_rec": 6,
+    "stranek_stazeno": 19,
     "vynechano_kratke": 0,
     "vynechano_predsedajici": 0,
     "vystoupeni": 11,
     "zdroj": "stranky",
-    "zpracovano": "2026-12-01"
+    "zpracovano": "2026-12-03"
    },
    "4": {
     "hotovo": true,
