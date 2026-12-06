@@ -4,7 +4,7 @@ nazev: Stav aktualizací
 typ: materialy
 viditelnost: verejne
 autorita: oficialni-evidence
-stazeno: 2026-12-05
+stazeno: 2026-12-06
 ---
 
 # Stav aktualizací znalostní báze
@@ -15,30 +15,30 @@ jak dopadl a kolik dat v bázi je. Řádek, který v posledním běhu nebyl spu�
 neobnovuje týdenní zdroje), zůstává z předchozího běhu. Sloupce `Soubory` a `Řádky` se vždy
 přepočítají z aktuálního obsahu `data/`.
 
-Poslední běh: **2026-12-05 13:21 UTC, režim denni**.
+Poslední běh: **2026-12-06 13:30 UTC, režim denni**.
 
 | Zdroj | Poslední běh (UTC) | Výsledek | Poslední úspěšný běh | Soubory .md | Řádky .jsonl |
 |---|---|---|---|---|---|
 | `styleguide` styleguide.pirati.cz (barvy, písma) | — | nespuštěno | — | 1 | 0 |
-| `psp` psp.cz otevřená data (poslanci, hlasování) | 2026-12-05 13:21 (denni, 175 s) | OK | 2026-12-05 13:21 | 2837 | 33656 |
-| `steno` psp.cz stenozáznamy (vystoupení pirátských poslanců) | 2026-12-05 13:21 (denni, 123 s) | OK | 2026-12-05 13:21 | 1364 | 7913 |
+| `psp` psp.cz otevřená data (poslanci, hlasování) | 2026-12-06 13:30 (denni, 111 s) | OK | 2026-12-06 13:30 | 2837 | 33656 |
+| `steno` psp.cz stenozáznamy (vystoupení pirátských poslanců) | 2026-12-06 13:30 (denni, 73 s) | OK | 2026-12-06 13:30 | 1364 | 7913 |
 | `tisky` psp.cz sněmovní tisky a interpelace Pirátů | — | nespuštěno | — | 346 | 1188 |
 | `pozmenovaky` psp.cz pozměňovací návrhy a výbory Pirátů | — | nespuštěno | — | 1123 | 1123 |
 | `predpisy` předpisy a usnesení orgánů strany (rv.pirati.cz, rejstřík MV, archiv sbírky) | — | nespuštěno | — | 285 | 321 |
 | `ep_aktivita` Evropský parlament: projevy, otázky a zprávy pirátských europoslanců | — | nespuštěno | — | 422 | 555 |
 | `lide_pirati` lide.pirati.cz (struktura, lidé s funkcí) | — | nespuštěno | — | 293 | 735 |
-| `pirati_web` pirati.cz (aktuality, program, profily) | 2026-12-05 13:21 (denni, 83 s) | OK | 2026-12-05 13:21 | 3729 | 3642 |
+| `pirati_web` pirati.cz (aktuality, program, profily) | 2026-12-06 13:30 (denni, 64 s) | OK | 2026-12-06 13:30 | 3729 | 3642 |
 | `flickr` Flickr Pirátů (metadata alb) | — | nespuštěno | — | 1 | 125 |
-| `evidence` evidence.pirati.cz (lobbistické schůzky) | 2026-12-05 13:21 (denni, 3 s) | OK | 2026-12-05 13:21 | 7265 | 7766 |
-| `volby` volby.gov.cz (výsledky voleb a zvolení Piráti, ČSÚ) | 2026-12-05 13:21 (denni, 0 s) | OK | 2026-12-05 13:21 | 125 | 2080 |
+| `evidence` evidence.pirati.cz (lobbistické schůzky) | 2026-12-06 13:30 (denni, 2 s) | OK | 2026-12-06 13:30 | 7265 | 7766 |
+| `volby` volby.gov.cz (výsledky voleb a zvolení Piráti, ČSÚ) | 2026-12-06 13:30 (denni, 0 s) | OK | 2026-12-06 13:30 | 125 | 2080 |
 | `financovani` financování strany (ÚDH, transparentní účty Fio, Piroplácení) | — | nespuštěno | — | 38 | 204 |
-| `socialni_site` X a Bluesky poslanců | 2026-12-05 13:21 (denni, 73 s) | CHYBA: skript skončil s kódem 3 | 2026-12-04 05:14 | 400 | 1345 |
-| `kalendar` Pirátský kalendář akcí (veřejný Google kalendář, ICS) | 2026-12-05 13:21 (denni, 10 s) | OK | 2026-12-05 13:21 | 25 | 422 |
+| `socialni_site` X a Bluesky poslanců | 2026-12-06 13:30 (denni, 71 s) | CHYBA: skript skončil s kódem 3 | 2026-12-04 05:14 | 400 | 1345 |
+| `kalendar` Pirátský kalendář akcí (veřejný Google kalendář, ICS) | 2026-12-06 13:30 (denni, 1 s) | OK | 2026-12-06 13:30 | 25 | 423 |
 | `kraje` krajská zastupitelstva: usnesení a hlasování Pirátů (Plzeňský kraj) | — | nespuštěno | — | 746 | 1467 |
 | `subweby` subwebů strany | — | nespuštěno | — | 3640 | 0 |
 | `dokumenty` dokumenty strany (PDF) | — | nespuštěno | — | 8 | 0 |
 | `frankbold` publikace Frank Bold (frankbold.org; karty, plný text jen s licencí CC) | — | nespuštěno | — | 134 | 96 |
-| `media` média | 2026-12-05 13:21 (denni, 132 s) | OK | 2026-12-05 13:21 | 225 | 5372 |
+| `media` média | 2026-12-06 13:30 (denni, 107 s) | OK | 2026-12-06 13:30 | 225 | 5417 |
 | `systemy` systémy a návody | — | nespuštěno | — | 2 | 359 |
 
 ## Chyby posledního běhu
