@@ -15,6 +15,7 @@ a bez nutnosti cokoli připojovat. Totéž nabízí MCP server toolem `novinky`.
 
 ## Digesty
 
+- [2026-11-30 – 2026-12-06](2026-T49.md)
 - [2026-11-23 – 2026-11-29](2026-T48.md)
 - [2026-11-16 – 2026-11-22](2026-T47.md)
 - [2026-11-09 – 2026-11-15](2026-T46.md)
