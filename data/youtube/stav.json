@@ -2,12 +2,12 @@
  "kanaly": {
   "https://www.youtube.com/@CeskaPiratskaStrana": {
    "nazev": "Piráti",
-   "seznam_nacten": "2026-12-08T15:42:51",
-   "videi_v_seznamu": 634
+   "seznam_nacten": "2026-12-09T18:04:40",
+   "videi_v_seznamu": 635
   },
   "https://www.youtube.com/channel/UCcf12G_5igxOSZBFSt4eEAQ": {
    "nazev": "Markéta Gregorová",
-   "seznam_nacten": "2026-12-08T15:42:55",
+   "seznam_nacten": "2026-12-09T18:04:45",
    "videi_v_seznamu": 271
   }
  },
@@ -495,8 +495,8 @@
    "titulky": "zadne"
   },
   "4nMt1LTnJe8": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:47:14",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:07:46",
    "datum": "2018-08-14",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -588,6 +588,14 @@
    "stav": "hotovo",
    "titulky": "zadne"
   },
+  "5c7zN6Nma_A": {
+   "behu_bez_titulku": 1,
+   "cas": "2026-12-09T18:09:45",
+   "datum": "2018-07-11",
+   "jazyk_videa": null,
+   "stav": "hotovo",
+   "titulky": "zadne"
+  },
   "5l8yN_9popo": {
    "behu_bez_titulku": 2,
    "cas": "2026-11-28T13:10:28",
@@ -664,6 +672,14 @@
    "behu_bez_titulku": 2,
    "cas": "2026-10-12T12:17:45",
    "datum": "2025-10-10",
+   "jazyk_videa": null,
+   "stav": "hotovo",
+   "titulky": "zadne"
+  },
+  "6U8qHK5WjXI": {
+   "behu_bez_titulku": 1,
+   "cas": "2026-12-09T18:10:08",
+   "datum": "2018-07-09",
    "jazyk_videa": null,
    "stav": "hotovo",
    "titulky": "zadne"
@@ -797,8 +813,8 @@
    "titulky": "zadne"
   },
   "8-aW4VxILrU": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:45:31",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:05:58",
    "datum": "2018-09-11",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -1317,8 +1333,8 @@
    "titulky": "zadne"
   },
   "Du5VnQariN8": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:47:50",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:08:21",
    "datum": "2018-07-22",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -1413,8 +1429,8 @@
    "titulky": "zadne"
   },
   "EX8ozGgpMO0": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:46:40",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:07:11",
    "datum": "2018-08-27",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -1537,8 +1553,8 @@
    "titulky": "zadne"
   },
   "GeMtPran96U": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:47:38",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:08:09",
    "datum": "2018-08-07",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -1665,8 +1681,8 @@
    "titulky": "zadne"
   },
   "HGv2D-GuQVM": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:46:28",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:06:58",
    "datum": "2018-08-28",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -1764,6 +1780,14 @@
    "behu_bez_titulku": 2,
    "cas": "2026-11-20T13:03:08",
    "datum": "2021-10-01",
+   "jazyk_videa": null,
+   "stav": "hotovo",
+   "titulky": "zadne"
+  },
+  "I7hERqWO51Q": {
+   "behu_bez_titulku": 1,
+   "cas": "2026-12-09T18:10:19",
+   "datum": "2018-06-29",
    "jazyk_videa": null,
    "stav": "hotovo",
    "titulky": "zadne"
@@ -2402,6 +2426,14 @@
    "stav": "hotovo",
    "titulky": "zadne"
   },
+  "O6rHXbuw8Vk": {
+   "behu_bez_titulku": 1,
+   "cas": "2026-12-09T18:09:33",
+   "datum": "2018-07-11",
+   "jazyk_videa": null,
+   "stav": "hotovo",
+   "titulky": "zadne"
+  },
   "O7z5qUomBuw": {
    "behu_bez_titulku": 2,
    "cas": "2026-11-07T11:11:10",
@@ -2641,8 +2673,8 @@
    "titulky": "zadne"
   },
   "QYcuZW6veGY": {
-   "behu_bez_titulku": 7,
-   "cas": "2026-12-08T15:43:35",
+   "behu_bez_titulku": 8,
+   "cas": "2026-12-09T18:05:25",
    "datum": "2026-12-01",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -2673,8 +2705,8 @@
    "titulky": "zadne"
   },
   "QmSrgDBQScA": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:48:23",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:08:57",
    "datum": "2018-07-12",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -2775,8 +2807,8 @@
    "titulky": "zadne"
   },
   "RWlHMq_A9ks": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:45:54",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:06:23",
    "datum": "2018-09-10",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -2863,8 +2895,8 @@
    "titulky": "zadne"
   },
   "SH_lQZh7QMU": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:48:12",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:08:46",
    "datum": "2018-07-12",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -2887,8 +2919,8 @@
    "titulky": "zadne"
   },
   "SVfjSDtwhao": {
-   "behu_bez_titulku": 7,
-   "cas": "2026-12-08T15:43:23",
+   "behu_bez_titulku": 8,
+   "cas": "2026-12-09T18:05:12",
    "datum": "2026-12-01",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -3086,6 +3118,14 @@
    "stav": "hotovo",
    "titulky": "zadne"
   },
+  "UNdo_hIglfU": {
+   "behu_bez_titulku": 1,
+   "cas": "2026-12-09T18:09:21",
+   "datum": "2018-07-11",
+   "jazyk_videa": null,
+   "stav": "hotovo",
+   "titulky": "zadne"
+  },
   "UThVSNi_r0w": {
    "behu_bez_titulku": 2,
    "cas": "2026-11-07T11:13:42",
@@ -3159,8 +3199,8 @@
    "titulky": "zadne"
   },
   "V258r9fyt6s": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:48:02",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:08:34",
    "datum": "2018-07-12",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -3311,8 +3351,8 @@
    "titulky": "zadne"
   },
   "WeIuv2H6T2I": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:48:35",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:09:09",
    "datum": "2018-07-12",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -3427,8 +3467,8 @@
    "titulky": "zadne"
   },
   "Xjvy6Bi-H_o": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:46:17",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:06:46",
    "datum": "2018-08-28",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -3593,8 +3633,8 @@
    "titulky": "zadne"
   },
   "ZFXadc3t0w4": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:46:06",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:06:34",
    "datum": "2018-09-03",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -3609,8 +3649,8 @@
    "titulky": "zadne"
   },
   "ZVYsponsRSM": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:46:51",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:07:22",
    "datum": "2018-08-23",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -3687,8 +3727,8 @@
    "titulky": "zadne"
   },
   "ZqZtunxX37Q": {
-   "behu_bez_titulku": 11,
-   "cas": "2026-12-08T15:43:48",
+   "behu_bez_titulku": 12,
+   "cas": "2026-12-09T18:05:36",
    "datum": "2026-11-26",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -4043,8 +4083,8 @@
    "titulky": "zadne"
   },
   "c9WjteIpCAQ": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:45:21",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:05:47",
    "datum": "2018-09-11",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -4075,8 +4115,8 @@
    "titulky": "zadne"
   },
   "cZj1w5jooHs": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:47:26",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:07:58",
    "datum": "2018-08-08",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -5268,6 +5308,14 @@
    "stav": "hotovo",
    "titulky": "zadne"
   },
+  "n_5JYO4qOo4": {
+   "behu_bez_titulku": 1,
+   "cas": "2026-12-09T18:04:50",
+   "datum": "2026-12-09",
+   "jazyk_videa": null,
+   "stav": "hotovo",
+   "titulky": "zadne"
+  },
   "na457rLujPU": {
    "behu_bez_titulku": 2,
    "cas": "2026-11-16T12:54:51",
@@ -5507,8 +5555,8 @@
    "titulky": "zadne"
   },
   "q2o8qlr1g7A": {
-   "behu_bez_titulku": 6,
-   "cas": "2026-12-08T15:43:00",
+   "behu_bez_titulku": 7,
+   "cas": "2026-12-09T18:05:02",
    "datum": "2026-12-02",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -5726,6 +5774,14 @@
    "behu_bez_titulku": 2,
    "cas": "2026-10-10T10:59:37",
    "datum": "2014-12-13",
+   "jazyk_videa": null,
+   "stav": "hotovo",
+   "titulky": "zadne"
+  },
+  "s7yFYAn2nxA": {
+   "behu_bez_titulku": 1,
+   "cas": "2026-12-09T18:10:32",
+   "datum": "2018-06-28",
    "jazyk_videa": null,
    "stav": "hotovo",
    "titulky": "zadne"
@@ -6123,8 +6179,8 @@
    "titulky": "zadne"
   },
   "vRcx7L0itTg": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:47:02",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:07:35",
    "datum": "2018-08-15",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -6342,6 +6398,14 @@
    "stav": "hotovo",
    "titulky": "zadne"
   },
+  "xpgM1y9OxxU": {
+   "behu_bez_titulku": 1,
+   "cas": "2026-12-09T18:09:57",
+   "datum": "2018-07-10",
+   "jazyk_videa": null,
+   "stav": "hotovo",
+   "titulky": "zadne"
+  },
   "xpue-F7UigE": {
    "behu_bez_titulku": 2,
    "cas": "2026-10-16T09:14:11",
@@ -6439,8 +6503,8 @@
    "titulky": "zadne"
   },
   "ycL6ZA_MThY": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-08T15:45:42",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-09T18:06:10",
    "datum": "2018-09-11",
    "jazyk_videa": null,
    "stav": "hotovo",
