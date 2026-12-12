@@ -9,7 +9,7 @@ delka_s: 3223
 titulky: zadne
 viditelnost: verejne
 autorita: web
-stazeno: '2026-12-11'
+stazeno: '2026-12-12'
 ---
 
 # V kanclu s poslancem – Dana Balcarová
@@ -19,7 +19,7 @@ Video na kanálu Piráti, zveřejněno 2018-03-15, délka 53:43. <https://www.yo
 ## Popis videa
 
 > Pravidelné pondělní streamy z Poslanecké sněmovny. Zeptejte se poslanců Pirátů naživo, jak vypadá práce v Parlamentu.
-> FB: https://www.facebook.com/groups/332114030527834/
+> FB:   / 332114030527834
 
 ## Přepis
 
