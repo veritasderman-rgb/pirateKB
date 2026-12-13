@@ -48,8 +48,8 @@ def squash(s: str) -> str:
     return re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip()
 
 
-def soup_of(path: str) -> BeautifulSoup:
-    html = polite_get(BASE + path)
+def soup_of(path: str, *, use_cache: bool = True) -> BeautifulSoup:
+    html = polite_get(BASE + path, use_cache=use_cache)
     # Pojistka: některé pirátské weby mají obsah ve Vue <template>, kde get_text() vrací prázdno.
     html = html.replace(b"<template", b"<div data-template").replace(b"</template>", b"</div>")
     return BeautifulSoup(html, "lxml")
@@ -283,6 +283,19 @@ def main() -> None:
     reg_html = soup_of("/regiony/")
     region_paths = sorted({a["href"] for a in reg_html.select('a[href^="/regiony/"]') if UNIT_RE.match(a["href"])},
                           key=lambda p: int(p.split("/")[2]))
+    if not team_paths and not region_paths:
+        # Prázdný seznam je výpadek nebo chybová stránka (klidně uložená v cache), ne zrušení všech týmů.
+        # Zkusit jednou znovu mimo cache; když to nepomůže, skončit dřív, než se osoby.jsonl
+        # a struktura.jsonl přepíšou prázdnými soubory.
+        print("seznamy jsou prázdné, zkouším znovu mimo cache", file=sys.stderr)
+        tymy_html = soup_of("/tymy/", use_cache=False)
+        team_paths = sorted({a["href"] for a in tymy_html.select('a[href^="/tym/"]') if UNIT_RE.match(a["href"])},
+                            key=lambda p: int(p.split("/")[2]))
+        reg_html = soup_of("/regiony/", use_cache=False)
+        region_paths = sorted({a["href"] for a in reg_html.select('a[href^="/regiony/"]') if UNIT_RE.match(a["href"])},
+                              key=lambda p: int(p.split("/")[2]))
+        if not team_paths and not region_paths:
+            sys.exit("CHYBA: lide.pirati.cz nevrátil žádný tým ani region; uložená data ponechávám beze změny.")
     print(f"tymy v seznamu: {len(team_paths)}, regiony v seznamu: {len(region_paths)}", file=sys.stderr)
 
     people: dict[str, dict] = {}

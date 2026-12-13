@@ -252,6 +252,10 @@ TISK_RE = re.compile(r"^(\d+(?:/\d+)?) - (.*)$", re.S)
 
 def parse_rss(raw: bytes) -> list[dict]:
     root = ET.fromstring(raw)
+    # Dobře utvořená chybová stránka (XHTML) by se jinak přečetla jako RSS bez položek a hlasování
+    # senátora by z výstupu tiše zmizela. Cokoli jiného než RSS kanál je chyba vstupu.
+    if root.tag != "rss" and root.find("channel") is None:
+        raise ET.ParseError(f"odpověď není RSS (kořenový prvek <{root.tag}>)")
     out = []
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
@@ -446,7 +450,18 @@ def main() -> None:
     for s in senatori:
         raw = polite_get(s["rss_hlasovani"], max_age=6 * 3600)
         terms = {m["obdobi_cislo"] for m in s["mandaty"]}
-        items = [it for it in parse_rss(raw) if it["o"] in terms]  # jen období s pirátským mandátem
+        try:
+            parsed = parse_rss(raw)
+        except ET.ParseError:
+            # Senát místo RSS občas vrátí HTML (WAF, výpadek) a ta odpověď zůstane v cache.
+            # Jeden pokus mimo cache; když ani ten není XML, skončit bez zápisu (výstup se skládá
+            # ze všech senátorů, vynecháním jednoho by z dat zmizela jeho hlasování).
+            try:
+                parsed = parse_rss(polite_get(s["rss_hlasovani"], use_cache=False))
+            except ET.ParseError as e:
+                sys.exit(f"CHYBA: RSS hlasování ({s['jmeno']}) není platné XML ani napodruhé: {e}. "
+                         "Uložená data ponechávám beze změny.")
+        items = [it for it in parsed if it["o"] in terms]  # jen období s pirátským mandátem
         print(f"  {s['jmeno']}: {len(items)} záznamů v RSS (období {sorted(terms)})", file=sys.stderr)
         for it in items:
             key = (it["o"], it["schuze"], it["cislo"])
