@@ -252,6 +252,10 @@ TISK_RE = re.compile(r"^(\d+(?:/\d+)?) - (.*)$", re.S)
 
 def parse_rss(raw: bytes) -> list[dict]:
     root = ET.fromstring(raw)
+    # Dobře utvořená chybová stránka (XHTML) by se jinak přečetla jako RSS bez položek a hlasování
+    # senátora by z výstupu tiše zmizela. Cokoli jiného než RSS kanál je chyba vstupu.
+    if root.tag != "rss" and root.find("channel") is None:
+        raise ET.ParseError(f"odpověď není RSS (kořenový prvek <{root.tag}>)")
     out = []
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
