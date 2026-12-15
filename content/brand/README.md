@@ -17,3 +17,5 @@ nebo `navod`, povinné `autorita` a `reviewed_at`).
 Soubory:
 - `pravidla.md`: barvy, písma, loga, pravidla použití (odlišeno ověřené / k doplnění).
 - `ton-komunikace.md`: jak píšeme (podle tiskových zpráv 2026).
+- `brand-manual-2026.md`: Brand manuál 2026 podle balíčku Grafika Q4 2026 (symbol s přechodem,
+  barvy, přechody, Bebas Neue Pro, prvky pro sociální sítě); návrh, každé pravidlo má štítek původu.
