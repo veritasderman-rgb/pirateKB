@@ -18,6 +18,12 @@
 #
 # Pokud poslanec má účet, který tu chybí, doplňte ho a spusťte skript znovu; výstupy
 # se slučují podle id příspěvku, nic se nemaže.
+#
+# 2026-12-16: doplněny účty exposlanců, europoslanců, bývalých senátorů, bývalého
+# ministra pro legislativu a místopředsedů strany (návrh z inbox/grok-bot/).
+# Účty s overit: true jsou nejisté (shoda jen podle jména) a skript je stahuje
+# jen s --i-neoverene. Jana Patková: x opraveno z PatkovaJana (účet neexistuje)
+# na JanaPiratka.
 
 ucty:
   - jmeno: Hana Ančincová
@@ -70,32 +76,32 @@ ucty:
     poznamka: Bluesky profil „Architektka, pirátka, výtvarnice, lektorka“, 0 příspěvků; shoda jména, totožnost neověřena.
 
   - jmeno: Šárka Kučerová
-    x: null          # profil na pirati.cz/lide neexistuje, odkaz na X nenalezen; doplnit ručně
+    x: SariKucerova
     bluesky: null
-    overit: false
-    zdroj_odkazu: null
-    poznamka: Na pirati.cz/lide není profil, Bluesky vyhledávání bez výsledku.
+    overit: true     # jen shoda jména; bio Piráty nezmiňuje, ověřit před stažením
+    zdroj_odkazu: https://x.com/SariKucerova
+    poznamka: "Exposlankyně (říjen–listopad 2025). Vyhledání na X, POUZE shoda jména a témat (politika, školství), bio Piráty nezmiňuje – ověřit před zařazením. Na pirati.cz/lide není profil, Bluesky vyhledávání bez výsledku."
 
   - jmeno: Lenka Martínková Španihelová
-    x: null          # profil https://www.pirati.cz/lide/lenka-martinkova-spanihelova/ odkaz na X neuvádí; doplnit ručně
+    x: SpanihelovaM_L
     bluesky: null
     overit: false
     zdroj_odkazu: https://www.pirati.cz/lide/lenka-martinkova-spanihelova/
-    poznamka: Bluesky vyhledávání bez výsledku.
+    poznamka: "Účet nalezen vyhledáním na X (jméno „Lenka M. Španihelová“, ověřený účet založený 2025-10, příspěvky z pozice poslankyně); profil na pirati.cz odkaz na X neuvádí. Bluesky vyhledávání bez výsledku."
 
   - jmeno: Michaela Moricová
-    x: null          # profil https://www.pirati.cz/lide/michaela-moricova/ odkaz na X neuvádí; doplnit ručně
+    x: Misa_Moricova
     bluesky: null
     overit: false
     zdroj_odkazu: https://www.pirati.cz/lide/michaela-moricova/
-    poznamka: Bluesky vyhledávání bez výsledku.
+    poznamka: "Účet nalezen vyhledáním na X (bio „Poslankyně Parlamentu ČR za MSK“, „Pirátská opozice“); profil na pirati.cz odkaz na X neuvádí. Bluesky vyhledávání bez výsledku."
 
   - jmeno: Jana Patková
-    x: PatkovaJana
+    x: JanaPiratka   # bylo PatkovaJana; účet @PatkovaJana na X neexistuje
     bluesky: null
     overit: false
     zdroj_odkazu: https://www.pirati.cz/lide/jana-patkova/
-    poznamka: Bluesky nenalezeno.
+    poznamka: "Skutečný účet je @JanaPiratka (bio „Poslankyně za Piráty“, odkaz janapatkova.cz, založen 2025-10). @PatkovaJana neexistuje. Bluesky nenalezeno."
 
   - jmeno: Barbora Pipášová
     x: BarboraPipasova
@@ -126,11 +132,11 @@ ucty:
     poznamka: Bluesky nenalezeno.
 
   - jmeno: Gabriela Svárovská
-    x: null          # profil na pirati.cz/lide neexistuje (zvolena za Zelené na pirátské kandidátce); odkaz na X doplnit ručně
+    x: gabriela_sva
     bluesky: gabrielasva.bsky.social
     overit: false
     zdroj_odkazu: searchActors "Gabriela Svárovská" (public.api.bsky.app)
-    poznamka: Bluesky profil „Poslankyně Parlamentu, Spolupředsedkyně Zelených“.
+    poznamka: "Bluesky profil „Poslankyně Parlamentu, Spolupředsedkyně Zelených“. Účet na X nalezen vyhledáním (bio „Poslankyně & spolupředsedkyně @zeleni_cz“)."
 
   - jmeno: Samuel Volpe
     x: samuel_volpe_
@@ -152,3 +158,217 @@ ucty:
     overit: false
     zdroj_odkazu: https://www.pirati.cz/lide/eva-sramkova/
     poznamka: Bluesky nenalezeno.
+
+# --- Doplněno 2026-12-16: exposlanci, europoslanci, senátoři, bývalý ministr
+# a místopředsedové. Rozšíření okruhu mimo poslance období 2025 ověří kurátor.
+# Účty s overit: true skript stahuje jen s --i-neoverene.
+
+  - jmeno: Jiří Hlavenka
+    x: hlavenkajiri
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/hlavenkajiri
+    poznamka: "Role: 3. místopředseda Pirátů. Ověření: vyhledání na X; bio „…místopředseda Pirátské strany“, ověřený účet"
+
+  - jmeno: Jakub Michálek
+    x: JakubMichalek19
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/JakubMichalek19
+    poznamka: "Role: exposlanec, bývalý předseda poslaneckého klubu. Ověření: profil pirati.cz (data/pirati-web/lide/jakub-michalek.md)"
+
+  - jmeno: Mikuláš Ferjenčík
+    x: Mikiferjencik
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/Mikiferjencik
+    poznamka: "Role: exposlanec. Ověření: profil pirati.cz (mikulas-ferjencik.md); bio „Prostořeký Pirát“"
+
+  - jmeno: Klára Kocmanová
+    x: KlaraKocmanova
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/KlaraKocmanova
+    poznamka: "Role: exposlankyně. Ověření: profil pirati.cz (klara-kocmanova.md); bio „Pirátská poslankyně“"
+
+  - jmeno: Tomáš Martínek
+    x: TomasMartinekCZ
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/TomasMartinekCZ
+    poznamka: "Role: exposlanec. Ověření: profil pirati.cz (tomas-martinek.md); bio „2017-2021 poslanec … člen @PiratskaStrana“"
+
+  - jmeno: Ondřej Profant
+    x: ondrej_profant
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/ondrej_profant
+    poznamka: "Role: exposlanec, bývalý náměstek ministra pro legislativu. Ověření: profil pirati.cz (ondrej-profant.md); bio „…náměstka člena vlády a poslance za Piráty“"
+
+  - jmeno: Lukáš Černohorský
+    x: cernohorskyl
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/cernohorskyl
+    poznamka: "Role: exposlanec, bývalý náměstek ministra pro místní rozvoj. Ověření: profil pirati.cz (lukas-cernohorsky.md)"
+
+  - jmeno: Jan Lipavský
+    x: JanLipavsky
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/JanLipavsky
+    poznamka: "Role: exposlanec, bývalý ministr zahraničních věcí. Ověření: vyhledání na X; ověřený účet, 111 tis. sledujících, bio „Poslanec Parlamentu ČR“"
+
+  - jmeno: Mikuláš Peksa
+    x: vonpecka
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/vonpecka
+    poznamka: "Role: exposlanec, bývalý europoslanec. Ověření: vyhledání na X; známý handle, bio dnes „Volt member“ (už není Pirát); @PiratskaStrana ho dříve označovala jako „Pirát @vonpecka“"
+
+  - jmeno: Dana Balcarová
+    x: DanaBalcarova
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/DanaBalcarova
+    poznamka: "Role: exposlankyně. Ověření: vyhledání na X; jméno, reposty pirátských účtů (@PiratskaStrana, @piratipraha)"
+
+  - jmeno: Lukáš Bartoň
+    x: BartonPirat
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/BartonPirat
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; jméno účtu „Lukáš Bartoň | Pirát“"
+
+  - jmeno: František Elfmark
+    x: ElfmarkF
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/ElfmarkF
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; bio „…Zastupitel města Uh. Hradiště a exposlanec ČR“"
+
+  - jmeno: Radek Holomčík
+    x: RadekHolomcik
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/RadekHolomcik
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; jméno, příspěvky vzpomínající na vstup do Sněmovny 2017, odpovědi @JanaLeitnerova"
+
+  - jmeno: Martin Jiránek
+    x: MartinJiranek
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/MartinJiranek
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; jméno, bio o startupech (Česká startupová asociace)"
+
+  - jmeno: Lukáš Kolářík
+    x: lukas_kolarik
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/lukas_kolarik
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; příspěvky z let 2017–2018 o Pirátech; účet neaktivní od 2018"
+
+  - jmeno: František Kopřiva
+    x: FrantisekKopiva
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/FrantisekKopiva
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; vlákno z 2025-03-19 o ukončení členství v České pirátské straně a působení ve sněmovně"
+
+  - jmeno: Lenka Kozlová
+    x: Kozlova_Pirati
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/Kozlova_Pirati
+    poznamka: "Role: exposlankyně. Ověření: vyhledání na X; handle „Kozlova_Pirati“, příspěvky o jednání PSP"
+
+  - jmeno: František Navrkal
+    x: NavrkalF
+    bluesky: null
+    overit: true
+    zdroj_odkazu: https://x.com/NavrkalF
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; POUZE shoda jména, repostuje pirátské účty; bio Piráty nezmiňuje – ověřit před zařazením"
+
+  - jmeno: Vojtěch Pikal
+    x: vojtechpikal
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/vojtechpikal
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; bio „Kandidát č. 8 v Olomouckém kraji za Piráty“; jen 2 dostupné příspěvky"
+
+  - jmeno: Jan Pošvář
+    x: PosvarJan
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/PosvarJan
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; bio „Nadšený Pirát z Vysočiny“"
+
+  - jmeno: Petr Třešňák
+    x: petr_tresnak
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/petr_tresnak
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; bio „…bývalý poslanec, náměstek ministra, zastupitel a starosta města Mariánské Lázně“"
+
+  - jmeno: Tomáš Vymazal
+    x: tom_vymazal
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/tom_vymazal
+    poznamka: "Role: exposlanec. Ověření: vyhledání na X; bio „member of the Czech parliament for the Pirate Party“, odkaz pirati.cz"
+
+  - jmeno: Markéta Gregorová
+    x: MarketkaG
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/MarketkaG
+    poznamka: "Role: europoslankyně. Ověření: profil pirati.cz (marketa-gregorova.md)"
+
+  - jmeno: Marcel Kolaja
+    x: MarcelKolaja
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/MarcelKolaja
+    poznamka: "Role: bývalý europoslanec. Ověření: vyhledání na X; ověřený účet (government), odkaz kolaja.eu"
+
+  - jmeno: Michal Šalomoun
+    x: michal_salomoun
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/michal_salomoun
+    poznamka: "Role: bývalý ministr pro legislativu (nominant Pirátů). Ověření: profil pirati.cz (michal-salomoun.md); bio „bývalý ministr pro legislativu za Piráty“"
+
+  - jmeno: Adéla Sucharda Šípová
+    x: adela_sipova
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/adela_sipova
+    poznamka: "Role: bývalá senátorka (zvolena za Piráty, mandát do 10/2026). Ověření: profil pirati.cz (adela-sipova.md); bio „ex-senátorka … Kladno“"
+
+  - jmeno: Lukáš Wagenknecht
+    x: WagenknechtLuk
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/WagenknechtLuk
+    poznamka: "Role: bývalý senátor (zvolen za Piráty). Ověření: vyhledání na X; ověřený účet, bio „Ekonom, auditor“"
+
+  - jmeno: Libor Michálek
+    x: MichalekLibor
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/MichalekLibor
+    poznamka: "Role: bývalý senátor (zvolen za koalici s Piráty 2012). Ověření: vyhledání na X; bio „…senátor“, příspěvky z voleb do Senátu 2012; poslední příspěvek 2012"
+
+  - jmeno: Hana Hajnová
+    x: PiratkaHanka
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/PiratkaHanka
+    poznamka: "Role: bývalá 2. místopředsedkyně Pirátů (dle profilu pirati.cz), zastupitelka Telče. Ověření: profil pirati.cz (hana-hajnova.md)"
+
+  - jmeno: Jana Holomčík Leitnerová
+    x: JanaLeitnerova
+    bluesky: null
+    overit: false
+    zdroj_odkazu: https://x.com/JanaLeitnerova
+    poznamka: "Role: bývalá 3. místopředsedkyně Pirátů (dle profilu pirati.cz), radní Jihomoravského kraje. Ověření: profil pirati.cz (jana-holomcik-leitnerova.md)"
