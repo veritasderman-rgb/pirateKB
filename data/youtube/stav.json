@@ -2,12 +2,12 @@
  "kanaly": {
   "https://www.youtube.com/@CeskaPiratskaStrana": {
    "nazev": "Piráti",
-   "seznam_nacten": "2026-12-16T15:29:23",
+   "seznam_nacten": "2026-12-17T11:05:50",
    "videi_v_seznamu": 637
   },
   "https://www.youtube.com/channel/UCcf12G_5igxOSZBFSt4eEAQ": {
    "nazev": "Markéta Gregorová",
-   "seznam_nacten": "2026-12-16T15:29:27",
+   "seznam_nacten": "2026-12-17T11:05:54",
    "videi_v_seznamu": 272
   }
  },
@@ -589,8 +589,8 @@
    "titulky": "auto"
   },
   "4s-czk15noI": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-16T15:29:45",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-17T11:06:12",
    "datum": "2026-12-16",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -1921,8 +1921,8 @@
    "titulky": "zadne"
   },
   "HtTr6Q7eM08": {
-   "behu_bez_titulku": 7,
-   "cas": "2026-12-16T15:29:57",
+   "behu_bez_titulku": 8,
+   "cas": "2026-12-17T11:06:24",
    "datum": "2026-12-10",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -5733,8 +5733,8 @@
    "titulky": "zadne"
   },
   "n_5JYO4qOo4": {
-   "behu_bez_titulku": 8,
-   "cas": "2026-12-16T15:30:08",
+   "behu_bez_titulku": 9,
+   "cas": "2026-12-17T11:06:35",
    "datum": "2026-12-09",
    "jazyk_videa": null,
    "stav": "hotovo",
@@ -7109,8 +7109,8 @@
    "titulky": "zadne"
   },
   "zElomwOdJxk": {
-   "behu_bez_titulku": 1,
-   "cas": "2026-12-16T15:29:32",
+   "behu_bez_titulku": 2,
+   "cas": "2026-12-17T11:06:00",
    "datum": "2026-12-16",
    "jazyk_videa": null,
    "stav": "hotovo",
