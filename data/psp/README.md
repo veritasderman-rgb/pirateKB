@@ -1,7 +1,7 @@
 ---
 zdroj: https://www.psp.cz/sqw/hp.sqw?k=1300
 nazev: Hlasování pirátských poslanců (otevřená data PSP)
-stazeno: '2026-12-18'
+stazeno: '2026-12-19'
 viditelnost: verejne
 autorita: oficialni-data-psp
 typ: hlasovani
@@ -9,13 +9,13 @@ typ: hlasovani
 
 # Hlasování pirátských poslanců (otevřená data PSP)
 
-Staženo 2026-12-18 z https://www.psp.cz/sqw/hp.sqw?k=1300.
+Staženo 2026-12-19 z https://www.psp.cz/sqw/hp.sqw?k=1300.
 
 | volební období (rok voleb) | počet hlasování | soubor |
 |---|---|---|
 | 2017 | 10267 | hlasovani-2017.jsonl |
 | 2021 | 9016 | hlasovani-2021.jsonl |
-| 2025 | 3427 | hlasovani-2025.jsonl |
+| 2025 | 3517 | hlasovani-2025.jsonl |
 
 ## poslanci.jsonl
 
